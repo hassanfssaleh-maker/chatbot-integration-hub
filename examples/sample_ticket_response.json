@@ -1,0 +1,12 @@
+{
+  "response_text": "Your support ticket has been created. Ticket ID: INC3A7F2B1. Priority: high. Our team will get back to you shortly.",
+  "metadata": {
+    "ticket_id": "INC3A7F2B1",
+    "priority": "high"
+  },
+  "suggested_actions": [
+    "Check ticket status",
+    "Create another ticket"
+  ],
+  "status": "success"
+}

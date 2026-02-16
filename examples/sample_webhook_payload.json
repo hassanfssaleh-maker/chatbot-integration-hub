@@ -1,0 +1,7 @@
+{
+  "user_id": "USR001",
+  "message": "How do I reset my online banking password?",
+  "intent": "search_knowledge",
+  "session_id": "sess-abc-123",
+  "metadata": null
+}
